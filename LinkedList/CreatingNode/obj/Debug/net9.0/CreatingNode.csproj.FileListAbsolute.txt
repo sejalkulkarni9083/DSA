@@ -1,0 +1,15 @@
+/home/tfl/sejal/DSA/LinkedList/CreatingNode/obj/Debug/net9.0/CreatingNode.GeneratedMSBuildEditorConfig.editorconfig
+/home/tfl/sejal/DSA/LinkedList/CreatingNode/obj/Debug/net9.0/CreatingNode.AssemblyInfoInputs.cache
+/home/tfl/sejal/DSA/LinkedList/CreatingNode/obj/Debug/net9.0/CreatingNode.AssemblyInfo.cs
+/home/tfl/sejal/DSA/LinkedList/CreatingNode/obj/Debug/net9.0/CreatingNode.csproj.CoreCompileInputs.cache
+/home/tfl/sejal/DSA/LinkedList/CreatingNode/obj/Debug/net9.0/CreatingNode.sourcelink.json
+/home/tfl/sejal/DSA/LinkedList/CreatingNode/bin/Debug/net9.0/CreatingNode
+/home/tfl/sejal/DSA/LinkedList/CreatingNode/bin/Debug/net9.0/CreatingNode.deps.json
+/home/tfl/sejal/DSA/LinkedList/CreatingNode/bin/Debug/net9.0/CreatingNode.runtimeconfig.json
+/home/tfl/sejal/DSA/LinkedList/CreatingNode/bin/Debug/net9.0/CreatingNode.dll
+/home/tfl/sejal/DSA/LinkedList/CreatingNode/bin/Debug/net9.0/CreatingNode.pdb
+/home/tfl/sejal/DSA/LinkedList/CreatingNode/obj/Debug/net9.0/CreatingNode.dll
+/home/tfl/sejal/DSA/LinkedList/CreatingNode/obj/Debug/net9.0/refint/CreatingNode.dll
+/home/tfl/sejal/DSA/LinkedList/CreatingNode/obj/Debug/net9.0/CreatingNode.pdb
+/home/tfl/sejal/DSA/LinkedList/CreatingNode/obj/Debug/net9.0/CreatingNode.genruntimeconfig.cache
+/home/tfl/sejal/DSA/LinkedList/CreatingNode/obj/Debug/net9.0/ref/CreatingNode.dll
