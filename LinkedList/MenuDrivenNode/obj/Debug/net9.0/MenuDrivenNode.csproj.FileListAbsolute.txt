@@ -1,0 +1,15 @@
+/home/tfl/sejal/DSA/LinkedList/MenuDrivenNode/bin/Debug/net9.0/MenuDrivenNode
+/home/tfl/sejal/DSA/LinkedList/MenuDrivenNode/bin/Debug/net9.0/MenuDrivenNode.deps.json
+/home/tfl/sejal/DSA/LinkedList/MenuDrivenNode/bin/Debug/net9.0/MenuDrivenNode.runtimeconfig.json
+/home/tfl/sejal/DSA/LinkedList/MenuDrivenNode/bin/Debug/net9.0/MenuDrivenNode.dll
+/home/tfl/sejal/DSA/LinkedList/MenuDrivenNode/bin/Debug/net9.0/MenuDrivenNode.pdb
+/home/tfl/sejal/DSA/LinkedList/MenuDrivenNode/obj/Debug/net9.0/MenuDrivenNode.GeneratedMSBuildEditorConfig.editorconfig
+/home/tfl/sejal/DSA/LinkedList/MenuDrivenNode/obj/Debug/net9.0/MenuDrivenNode.AssemblyInfoInputs.cache
+/home/tfl/sejal/DSA/LinkedList/MenuDrivenNode/obj/Debug/net9.0/MenuDrivenNode.AssemblyInfo.cs
+/home/tfl/sejal/DSA/LinkedList/MenuDrivenNode/obj/Debug/net9.0/MenuDrivenNode.csproj.CoreCompileInputs.cache
+/home/tfl/sejal/DSA/LinkedList/MenuDrivenNode/obj/Debug/net9.0/MenuDrivenNode.sourcelink.json
+/home/tfl/sejal/DSA/LinkedList/MenuDrivenNode/obj/Debug/net9.0/MenuDrivenNode.dll
+/home/tfl/sejal/DSA/LinkedList/MenuDrivenNode/obj/Debug/net9.0/refint/MenuDrivenNode.dll
+/home/tfl/sejal/DSA/LinkedList/MenuDrivenNode/obj/Debug/net9.0/MenuDrivenNode.pdb
+/home/tfl/sejal/DSA/LinkedList/MenuDrivenNode/obj/Debug/net9.0/MenuDrivenNode.genruntimeconfig.cache
+/home/tfl/sejal/DSA/LinkedList/MenuDrivenNode/obj/Debug/net9.0/ref/MenuDrivenNode.dll

@@ -3,15 +3,13 @@
 public class Node
 {
     public int Data;
-    public Node Next;
+    public Node? Next;
 }
 
 public class Program
 {
     static void Main()
     {
-
-
         Node n1 = new Node();
         n1.Data = 20;
 
